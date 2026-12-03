@@ -1,0 +1,152 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test, coverage, type-checker, and linter caches
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python application logs and local environment files
+*.log
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# C / C++
+# ============================================================
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app/
+
+# Debug symbols and profiling output
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.gcda
+*.gcno
+*.prof
+*.profraw
+
+# CMake
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+_deps/
+
+# Other build systems
+.ninja_deps
+.ninja_log
+build.ninja
+meson-private/
+meson-logs/
+
+# ============================================================
+# Unreal Engine 5
+# ============================================================
+# Generated project data; do not ignore Config, Content, Source,
+# Plugins, or project descriptor files (.uproject).
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# IDE / editor-generated files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.xcuserdata/
+*.swn
+*.swo
+*.swp
+
+# Unreal build and crash artifacts
+*.dmp
+*.crash
+CrashReportClient/
+
+# ============================================================
+# REBOUND (N-body simulation) / scientific computing
+# ============================================================
+# REBOUND binary simulation archives / checkpoints. Keep source data
+# formats such as .h5, .fits, .npy, and .dat unless you intentionally
+# want to ignore them; those are often important project inputs.
+rebound_output/
+simulation_output/
+*.dump
+*.reb
+*.reb.gz
+*.checkpoint
+*.chk
+
+# Common scientific / numerical outputs
+
+# ============================================================
+# Editors, operating systems, and local tooling
+# ============================================================
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
