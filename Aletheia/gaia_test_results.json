@@ -1,0 +1,69 @@
+{
+  "project": "Gaia Sky DR3 Bright independent importer and verification system",
+  "test_scope": "synthetic fixtures only; complete original DR3 Bright source data was not provided or processed",
+  "python_compile": {
+    "pass": true,
+    "files": [
+      "gaia_pipeline.py",
+      "test_gaia_pipeline.py",
+      "gaiadecoder.py"
+    ]
+  },
+  "unittest_suite": {
+    "methods": 19,
+    "passed": 19,
+    "failed": 0,
+    "errors": 0,
+    "duration_seconds": 0.455
+  },
+  "corruption_injection": {
+    "pass": true,
+    "passed": 119,
+    "total": 119,
+    "clean_control": {
+      "pass": true,
+      "records": 3,
+      "errors": []
+    }
+  },
+  "tested_workflows": [
+    "new GSBX2 export",
+    "read-only GSBX2 verification",
+    "overwrite with recoverable promotion",
+    "legacy GSBX v1 verification",
+    "legacy-to-GSBX2 migration",
+    "same-volume staging and cleanup",
+    "rollback after post-rename fsync failure",
+    "interrupted promotion recovery",
+    "lookup by 64-bit source ID",
+    "lookup by HIP",
+    "lookup by alias",
+    "angular cone query",
+    "3D radius query",
+    "read-only verification leaves selected export files unchanged"
+  ],
+  "format": {
+    "name": "GSBX2",
+    "version": 2,
+    "header_bytes": 512,
+    "fixed_record_bytes": 256,
+    "sections": [
+      "fixed records",
+      "UTF-16BE name section",
+      "exact original raw source-record section"
+    ]
+  },
+  "real_dataset_import": "NOT_RUN",
+  "independent_gaia_archive_scientific_crosscheck": "NOT_PERFORMED",
+  "production_performance_comparison": "NOT_MEASURED",
+  "unresolved": [
+    "actual source-file trailing-byte distribution and legitimate padding policy",
+    "20,265 observed SourceID/HIP equalities and source-generator provenance",
+    "individual 25 kpc and 11,111.111 pc distance provenance",
+    "whether zero radial velocities include missing-value substitution",
+    "exact Gaia Sky writer release evidence for source versions 3 and 4",
+    "epoch/frame provenance for the merged bright/LOD catalog",
+    "UE5 C++ reader integration and runtime benchmark",
+    "stellar masses and REBOUND initial-condition preparation"
+  ]
+}
